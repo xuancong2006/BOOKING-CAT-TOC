@@ -523,7 +523,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }).catch(err => console.log("Webhook Khach:", err));
 
         if (adminPayload.to_email && adminPayload.to_email.toLowerCase() !== (emailPayload.to_email || "")
-        .toLowerCase()) {
+            .toLowerCase()) {
             setTimeout(() => {
                 fetch(webhookUrl, {
                     method: "POST",
